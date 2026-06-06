@@ -372,7 +372,7 @@ class LaplaTrainer:
                 tqdm.write(f"Epoch: {epoch + 1:03d} | Loss: {epoch_loss:.4f}")
 
                 stale_epochs = 0 if improved else stale_epochs + 1
-                if self.early_stop_patience and best_epoch > 0 and stale_epochs >= self.early_stop_patience:
+                if self.early_stop_patience and best_epoch > 0 and stale_epochs >= self.early_stop_patience and epoch > 40:
                     break
 
         if bool(self.args.save_embeddings):

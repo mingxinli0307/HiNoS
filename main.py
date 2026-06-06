@@ -76,8 +76,6 @@ def main(args):
 
     print("\n" + "=" * 50)
     print("Final Results:")
-    print(f"Best Epoch: {best_epoch:03d}")
-    print(f"Best kx   : {best_fac:.1f}")
     print(f"Best F1   : {best_metrics.get('F1', 0.0):.4f}")
     print(f"Best NMI  : {best_metrics.get('NMI', 0.0):.4f}")
     print(f"Best JAC  : {best_metrics.get('JAC', 0.0):.4f}")
