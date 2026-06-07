@@ -2,6 +2,19 @@
 
 This is the PyTorch implementation of HiNoS.
 
+## Requirements
+
+Conda environment:
+
+- Python 3.7.12
+- PyTorch 1.13.1
+- CUDA 11.7 
+- NumPy 1.16.4
+- SciPy 1.5.2
+- NetworkX 2.5.1
+- tqdm 4.41.1
+
+
 ## Prepare
 
 To run the code, you need to prepare the datasets and pre-trained node embeddings.
